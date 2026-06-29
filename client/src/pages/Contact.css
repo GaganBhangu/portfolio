@@ -1,0 +1,67 @@
+.contact-body {
+  padding: 2.5rem 1.5rem;
+}
+
+.contact-info-wrap {
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  max-width: 480px;
+}
+
+.contact-info-wrap h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1.25rem;
+}
+
+.contact-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.ci-item {
+  display: flex;
+  gap: 0.875rem;
+  align-items: flex-start;
+}
+
+.ci-icon-wrap {
+  font-size: 1.1rem;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary-light);
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.ci-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 0.2rem;
+}
+
+.ci-value {
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.ci-link {
+  color: var(--primary);
+  transition: opacity 0.15s;
+}
+
+.ci-link:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
